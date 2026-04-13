@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main2"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    tools:context=".MainActivity2">
+
+    <TextView
+        android:id="@+id/titulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"
+        android:text="@string/label_titulo"
+        android:textSize="28sp"
+        android:textStyle="italic"
+        android:typeface="serif" />
+
+    <TextView
+        android:id="@+id/show_nome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/titulo"
+        android:layout_marginTop="40dp"
+        android:text="@string/label_show_nome"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/valor_nome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBaseline="@+id/show_nome"
+        android:layout_marginStart="8dp"
+        android:layout_toEndOf="@+id/show_nome"
+        android:textSize="18sp"
+        tools:text="Lucas Vegi" />
+
+    <TextView
+        android:id="@+id/show_idade"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/show_nome"
+        android:layout_marginTop="20dp"
+        android:text="@string/label_show_idade"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/valor_idade"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBaseline="@+id/show_idade"
+        android:layout_marginStart="8dp"
+        android:layout_toEndOf="@+id/show_idade"
+        android:textSize="18sp"
+        tools:text="25 anos" />
+
+    <TextView
+        android:id="@+id/show_peso"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/show_idade"
+        android:layout_marginTop="20dp"
+        android:text="@string/label_show_peso"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/valor_peso"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBaseline="@+id/show_peso"
+        android:layout_marginStart="8dp"
+        android:layout_toEndOf="@+id/show_peso"
+        android:textSize="18sp"
+        tools:text="63.5 Kg" />
+
+    <TextView
+        android:id="@+id/show_altura"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/show_peso"
+        android:layout_marginTop="20dp"
+        android:text="@string/label_show_altura"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/valor_altura"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBaseline="@+id/show_altura"
+        android:layout_marginStart="8dp"
+        android:layout_toEndOf="@+id/show_altura"
+        android:textSize="18sp"
+        tools:text="1.70 m" />
+
+    <TextView
+        android:id="@+id/show_imc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/show_altura"
+        android:layout_marginTop="20dp"
+        android:text="@string/label_show_imc"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/valor_imc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBaseline="@+id/show_imc"
+        android:layout_marginStart="8dp"
+        android:layout_toEndOf="@+id/show_imc"
+        android:textSize="18sp"
+        tools:text="21.7 Kg/m²" />
+
+    <TextView
+        android:id="@+id/show_class"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/show_imc"
+        android:layout_marginTop="20dp"
+        android:text="@string/label_show_class"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/valor_class"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBaseline="@+id/show_class"
+        android:layout_marginStart="8dp"
+        android:layout_toEndOf="@+id/show_class"
+        android:textSize="18sp"
+        tools:text="Saudável" />
+
+    <Button
+        android:id="@+id/button_activity1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/show_class"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="50dp"
+        android:padding="12dp"
+        android:text="@string/label_button" />
+
+</RelativeLayout>

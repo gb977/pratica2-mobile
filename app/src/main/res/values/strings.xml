@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">SeuApp</string>
+
+    <string name="label_nome">Nome:</string>
+    <string name="label_idade">Idade:</string>
+    <string name="label_peso">Peso (Kg):</string>
+    <string name="label_altura">Altura (m):</string>
+
+    <string name="label_titulo">Relatório Nutricional:</string>
+    <string name="label_show_nome">Nome:</string>
+    <string name="label_show_idade">Idade:</string>
+    <string name="label_show_peso">Peso:</string>
+    <string name="label_show_altura">Altura:</string>
+    <string name="label_show_imc">IMC:</string>
+    <string name="label_show_class">Classificação:</string>
+    <string name="label_button">Realizar Novo Cálculo:</string>
+
+    <string name="hint_nome">Digite seu nome</string>
+    <string name="hint_idade">Ex: 25</string>
+    <string name="hint_peso">Ex: 70.5</string>
+    <string name="hint_altura">Ex: 1.75</string>
+
+    <string name="btn_gerar_relatorio">Gerar Relatório Nutricional</string>
+</resources>

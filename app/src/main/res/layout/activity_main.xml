@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/label_nome"
+        android:layout_width="90dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_alignBaseline="@+id/digita_nome"
+        android:text="@string/label_nome"
+        android:labelFor="@+id/digita_nome" />
+
+    <EditText
+        android:id="@+id/digita_nome"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_toEndOf="@+id/label_nome"
+        android:layout_marginStart="8dp"
+        android:hint="@string/hint_nome"
+        android:inputType="textPersonName" />
+
+
+    <TextView
+        android:id="@+id/label_idade"
+        android:layout_width="90dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_alignBaseline="@+id/digita_idade"
+        android:text="@string/label_idade"
+        android:labelFor="@+id/digita_idade" />
+
+    <EditText
+        android:id="@+id/digita_idade"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/digita_nome"
+        android:layout_toEndOf="@+id/label_idade"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="12dp"
+        android:hint="@string/hint_idade"
+        android:inputType="number" />
+
+
+    <TextView
+        android:id="@+id/label_peso"
+        android:layout_width="90dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_alignBaseline="@+id/digita_peso"
+        android:text="@string/label_peso"
+        android:labelFor="@+id/digita_peso" />
+
+    <EditText
+        android:id="@+id/digita_peso"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/digita_idade"
+        android:layout_toEndOf="@+id/label_peso"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="12dp"
+        android:hint="@string/hint_peso"
+        android:inputType="numberDecimal" />
+
+
+    <TextView
+        android:id="@+id/label_altura"
+        android:layout_width="90dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_alignBaseline="@+id/digita_altura"
+        android:text="@string/label_altura"
+        android:labelFor="@+id/digita_altura" />
+
+    <EditText
+        android:id="@+id/digita_altura"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/digita_peso"
+        android:layout_toEndOf="@+id/label_altura"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="12dp"
+        android:hint="@string/hint_altura"
+        android:inputType="numberDecimal" />
+
+
+    <Button
+        android:id="@+id/botao_relatorio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/digita_altura"
+        android:layout_marginTop="32dp"
+        android:padding="16dp"
+        android:text="@string/btn_gerar_relatorio" />
+
+</RelativeLayout>
